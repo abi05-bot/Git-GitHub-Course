@@ -4,6 +4,7 @@
 ## 1. What is a Branch?
 
 A branch is a separate line of development. It allows developers to work on features without directly changing the main branch.
+A branch is a separate line of development. It allows developers to work on features without directly changing the main branch.
 
 ## 2. List Branches
 
