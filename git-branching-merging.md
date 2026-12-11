@@ -17,7 +17,6 @@ git branch -a
 
 ```bash
 git branch feature/login
-git switch feature/login
 ```
 
 Create and switch in one command:
