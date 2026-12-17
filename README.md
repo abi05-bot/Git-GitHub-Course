@@ -7,7 +7,9 @@ A quick-reference guide for version control with Git and collaboration on GitHub
 ## What is Git vs. GitHub?
 - **Git**: A local, distributed version control system to track file changes.
 - **GitHub**: A cloud-based platform to host Git repositories and collaborate with others.
-
+## What is Git vs. GitHub?
+- **Git**: A local, distributed version control system to track file changes.
+- **GitHub**: A cloud-based platform to host Git repositories and collaborate with others.
 
 ---
 
