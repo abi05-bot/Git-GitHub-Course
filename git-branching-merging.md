@@ -25,7 +25,7 @@ git switch -c feature/dashboard
 ```
 
 ## 4. Merge a Branch
-
+## 4. Merge a Branch
 First, switch to the destination branch:
 
 ```bash
